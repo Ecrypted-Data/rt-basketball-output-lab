@@ -1,0 +1,7 @@
+detector:
+  ros__parameters:
+    hsv_low: [4, 105, 85]
+    hsv_high: [28, 255, 255]
+    minimum_fill: 0.58
+    minimum_radius: 4.0
+    maximum_radius_fraction: 0.25
